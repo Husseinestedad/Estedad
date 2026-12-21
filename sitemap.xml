@@ -1,12 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://husseinestedad.github.io/Estedad/</loc>
   </url>
+
   <url>
     <loc>https://husseinestedad.github.io/Estedad/biography/</loc>
   </url>
+
   <url>
     <loc>https://husseinestedad.github.io/Estedad/music/</loc>
   </url>
+
+  <url>
+    <loc>https://husseinestedad.github.io/Estedad/about/</loc>
+  </url>
+
+  <url>
+    <loc>https://husseinestedad.github.io/Estedad/about/ar/</loc>
+  </url>
+
+  <url>
+    <loc>https://husseinestedad.github.io/Estedad/about/fa/</loc>
+  </url>
+
 </urlset>
