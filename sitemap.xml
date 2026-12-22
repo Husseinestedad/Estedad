@@ -1,7 +1,9 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
+  <!-- Main pages -->
   <url>
     <loc>https://husseinestedad.github.io/Estedad/</loc>
   </url>
@@ -18,6 +20,7 @@
     <loc>https://husseinestedad.github.io/Estedad/en/</loc>
   </url>
 
+  <!-- Music pages -->
   <url>
     <loc>https://husseinestedad.github.io/Estedad/fa/music/madal-amal/</loc>
   </url>
@@ -30,6 +33,7 @@
     <loc>https://husseinestedad.github.io/Estedad/en/music/madal-amal/</loc>
   </url>
 
+  <!-- Biography and general pages -->
   <url>
     <loc>https://husseinestedad.github.io/Estedad/biography/</loc>
   </url>
@@ -49,13 +53,44 @@
   <url>
     <loc>https://husseinestedad.github.io/Estedad/about/fa/</loc>
   </url>
-<url>
-  <loc>https://husseinestedad.github.io/Estedad/ar/watch/madal-amal/</loc>
-</url>
+
+  <!-- Arabic watch page -->
   <url>
-  <loc>https://husseinestedad.github.io/Estedad/fa/watch/madal-amal/</loc>
-</url>
-<url>
-  <loc>https://husseinestedad.github.io/Estedad/en/watch/madal-amal/</loc>
-</url>
+    <loc>https://husseinestedad.github.io/Estedad/ar/watch/madal-amal/</loc>
+    <xhtml:link rel="alternate" hreflang="ar"
+      href="https://husseinestedad.github.io/Estedad/ar/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="fa"
+      href="https://husseinestedad.github.io/Estedad/fa/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://husseinestedad.github.io/Estedad/en/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://husseinestedad.github.io/Estedad/en/watch/madal-amal/"/>
+  </url>
+
+  <!-- Persian watch page -->
+  <url>
+    <loc>https://husseinestedad.github.io/Estedad/fa/watch/madal-amal/</loc>
+    <xhtml:link rel="alternate" hreflang="ar"
+      href="https://husseinestedad.github.io/Estedad/ar/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="fa"
+      href="https://husseinestedad.github.io/Estedad/fa/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://husseinestedad.github.io/Estedad/en/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://husseinestedad.github.io/Estedad/en/watch/madal-amal/"/>
+  </url>
+
+  <!-- English watch page -->
+  <url>
+    <loc>https://husseinestedad.github.io/Estedad/en/watch/madal-amal/</loc>
+    <xhtml:link rel="alternate" hreflang="ar"
+      href="https://husseinestedad.github.io/Estedad/ar/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="fa"
+      href="https://husseinestedad.github.io/Estedad/fa/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="en"
+      href="https://husseinestedad.github.io/Estedad/en/watch/madal-amal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default"
+      href="https://husseinestedad.github.io/Estedad/en/watch/madal-amal/"/>
+  </url>
+
 </urlset>
