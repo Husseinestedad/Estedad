@@ -209,7 +209,8 @@ a:hover { color: #fff; }
 .button,
 .actions a,
 .buttons a,
-.lyrics-link {
+.lyrics-link,
+.watch-page-link a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -225,7 +226,8 @@ a:hover { color: #fff; }
 .button:hover,
 .actions a:hover,
 .buttons a:hover,
-.lyrics-link:hover {
+.lyrics-link:hover,
+.watch-page-link a:hover {
   color: #111 !important;
   background: var(--site-gold);
 }
