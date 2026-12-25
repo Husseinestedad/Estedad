@@ -65,6 +65,15 @@ body > header .logo {
   font-size: 13px;
   font-weight: 700;
 }
+.hero { text-align: center; margin: 0 auto 16px; }
+.hero .tag { color: var(--site-gold); font-size: 12px; letter-spacing: 2px; }
+body > header .brand,
+body > header .logo {
+  color: var(--site-gold);
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
 .container > header .subtitle,
 .container > header .sub,
 .container > header .artist,
