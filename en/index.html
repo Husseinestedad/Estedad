@@ -110,6 +110,16 @@ footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-ite
   .hero {padding:70px 0}
   .cards {grid-template-columns:1fr}
 }
+
+.contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:26px 0 24px}
+.contact-card{display:flex;align-items:center;gap:16px;min-height:112px;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:10px;transition:border-color .2s ease,transform .2s ease,background .2s ease}
+.contact-card:hover{border-color:var(--accent);background:#201f1c;transform:translateY(-3px)}
+.contact-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border:1px solid var(--accent);border-radius:14px;color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.02em;direction:ltr}
+.contact-copy{min-width:0}
+.contact-copy small{display:block;color:var(--accent);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.contact-copy strong{display:block;margin:3px 0;font-size:1.04rem;overflow-wrap:anywhere}
+.contact-copy span{display:block;color:var(--muted);font-size:.86rem;overflow-wrap:anywhere}
+
 </style>
 
 <script type="application/ld+json">
@@ -172,15 +182,7 @@ footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-ite
 <section id="music">
   <h2>Music</h2>
   <div class="cards">
-
-    <a class="card" href="music/madal-amal/">
-      <small>SINGLE · RAP</small>
-      <h3>ماضل أمل</h3>
-      <p>An Ahwazi Arabic rap single by Estedad (Hussein Estedad).</p>
-      <p>Listen to the song and watch the official video on YouTube ←</p>
-    </a>
-
-    <a class="card" href="https://youtube.com/@estedad" target="_blank" rel="noopener">
+<a class="card" href="https://youtube.com/@estedad" target="_blank" rel="noopener">
       <small>YOUTUBE</small>
       <h3>Official Channel</h3>
       <p>Music videos, releases, and latest updates.</p>
@@ -208,20 +210,18 @@ footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-ite
 </section>
 
 <section id="connect">
-  <h2>Connect</h2>
-  <p class="bio">
-    For music, media and collaboration updates, follow the official channels.
-  </p>
-  <div class="cta">
-    <a class="btn primary" href="https://youtube.com/@estedad" target="_blank" rel="noopener">YouTube</a>
-    <a class="btn" href="https://instagram.com/estedadofficial" target="_blank" rel="noopener">Instagram</a>
-    <a class="btn" href="https://soundcloud.com/estedad" target="_blank" rel="noopener noreferrer">SoundCloud</a>
-        <a class="btn" href="https://play.anghami.com/artist/12961726" target="_blank" rel="noopener">Anghami</a>
-  </div>
+<h2>Connect with Estedad</h2>
+<p class="bio">For music, media and collaboration inquiries, use the official contact channels.</p>
+<div class="contact-cards">
+<a class="contact-card" href="https://instagram.com/estedadofficial" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">IG</span><span class="contact-copy"><small>INSTAGRAM</small><strong>Official Instagram</strong><span>@estedadofficial · Follow updates</span></span></a>
+<a class="contact-card" href="https://t.me/est3dad" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">TG</span><span class="contact-copy"><small>TELEGRAM</small><strong>Official Telegram Channel</strong><span>Join the official channel</span></span></a>
+<a class="contact-card" href="mailto:estedadofficial@gmail.com"><span class="contact-icon" aria-hidden="true">@</span><span class="contact-copy"><small>EMAIL</small><strong>Business & Media Contact</strong><span>estedadofficial@gmail.com</span></span></a>
+</div>
+<div class="cta"><a class="btn primary" href="https://youtube.com/@estedad" target="_blank" rel="noopener">YouTube</a><a class="btn" href="https://soundcloud.com/estedad" target="_blank" rel="noopener noreferrer">SoundCloud</a><a class="btn" href="https://play.anghami.com/artist/12961726" target="_blank" rel="noopener">Anghami</a></div>
 </section>
 </main>
 
-<footer><span>© <span id="year"></span> Estedad · Official artist website</span><div class="footer-meta"><div>Official Telegram: <a href="https://t.me/est3dad" target="_blank" rel="noopener noreferrer">t.me/est3dad</a></div><div>Contact: <a href="mailto:estedadofficial@gmail.com">estedadofficial@gmail.com</a></div><div><a href="https://soundcloud.com/estedad" target="_blank" rel="noopener noreferrer">SoundCloud · Estedad — Official Profile</a></div></div></footer>
+<footer><span>© <span id="year"></span> Estedad · Official artist website</span><div class="official-soundcloud"><a href="https://soundcloud.com/estedad" target="_blank" rel="noopener noreferrer">SoundCloud · Estedad — Official Profile</a></div></footer>
 
 </div>
 <script>
