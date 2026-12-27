@@ -94,7 +94,7 @@ h1 {
 section {padding:50px 0;border-top:1px solid var(--line)}
 h2 {font-size:1.8rem}
 .bio {max-width:780px;color:#ded8ce;font-size:1.08rem}
-.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
 .card {
   display:block;
   background:var(--panel);
@@ -104,11 +104,7 @@ h2 {font-size:1.8rem}
 }
 .card small {color:var(--accent)}
 .card p {color:var(--muted)}
-footer {
-  padding:30px 0 45px;
-  color:#8f887e;
-  font-size:.85rem;
-}
+footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}.footer-meta {display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap}@media(max-width:700px){.footer-meta{width:100%;flex-direction:column;align-items:flex-start;gap:8px}}
 @media(max-width:700px) {
   header {align-items:flex-start;flex-direction:column}
   .hero {padding:70px 0}
@@ -225,11 +221,7 @@ footer {
 </section>
 </main>
 
-<footer>
-  © <span id="year"></span> Estedad · Official artist website
-  <div class="official-contact" style="padding:12px 0;color:inherit;text-align:center"><div>Official Telegram channel: <a href="https://t.me/est3dad" target="_blank" rel="noopener noreferrer">t.me/est3dad</a></div><div>Contact: <a href="mailto:estedadofficial@gmail.com">estedadofficial@gmail.com</a></div></div>
-<div class="official-soundcloud" style="padding:10px 0;text-align:center"><a href="https://soundcloud.com/estedad" target="_blank" rel="noopener noreferrer" aria-label="Hussein Estedad official SoundCloud">SoundCloud · Estedad — Official Profile</a></div>
-</footer>
+<footer><span>© <span id="year"></span> Estedad · Official artist website</span><div class="footer-meta"><div>Official Telegram: <a href="https://t.me/est3dad" target="_blank" rel="noopener noreferrer">t.me/est3dad</a></div><div>Contact: <a href="mailto:estedadofficial@gmail.com">estedadofficial@gmail.com</a></div><div><a href="https://soundcloud.com/estedad" target="_blank" rel="noopener noreferrer">SoundCloud · Estedad — Official Profile</a></div></div></footer>
 
 </div>
 <script>
