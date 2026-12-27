@@ -120,6 +120,45 @@ footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-ite
 .contact-copy strong{display:block;margin:3px 0;font-size:1.04rem;overflow-wrap:anywhere}
 .contact-copy span{display:block;color:var(--muted);font-size:.86rem;overflow-wrap:anywhere}
 
+
+/* Dark cinematic artist identity */
+:root{--bg:#101010;--panel:#171717;--text:#f1eee8;--muted:#aaa39a;--accent:#c6a46a;--line:#302d29;--red:#a52a32}
+html{scroll-padding-top:24px}
+body{background:radial-gradient(ellipse at 82% 10%,rgba(165,42,50,.13),transparent 34%),var(--bg)}
+.wrap{width:min(1160px,calc(100% - 48px))}
+header{padding:22px 0;border-color:rgba(198,164,106,.22)}
+.hero{position:relative;isolation:isolate;overflow:hidden;max-width:none;min-height:510px;padding:clamp(88px,13vw,158px) 0 105px;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;z-index:-1;inset:5% -12% auto auto;width:min(62vw,720px);height:min(62vw,720px);border:1px solid rgba(198,164,106,.12);border-radius:50%;box-shadow:0 0 0 44px rgba(198,164,106,.025),0 0 0 88px rgba(198,164,106,.018);pointer-events:none}
+.hero:after{content:"";position:absolute;z-index:-1;right:4%;bottom:16%;width:clamp(160px,24vw,310px);height:3px;background:linear-gradient(90deg,transparent,var(--red),transparent);opacity:.85}
+.hero-mark{display:block;color:rgba(241,238,232,.075);font-size:clamp(4.2rem,15vw,12rem);font-weight:900;letter-spacing:-.085em;line-height:.72;margin:0 0 34px;direction:ltr}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--accent);font-size:.76rem;letter-spacing:.2em;font-weight:800;text-transform:uppercase}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}
+h1{font-size:clamp(3rem,7.8vw,6.6rem);line-height:1.04;letter-spacing:-.065em;margin:20px 0 18px;max-width:950px}
+.subtitle{max-width:680px;color:#c4bdb3;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.75}
+.cta{gap:12px;margin-top:34px}
+.btn{padding:13px 21px;border-radius:3px;border-color:var(--accent);transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.btn:hover{transform:translateY(-2px);border-color:#e0c18c}
+.btn.primary{background:var(--accent);color:#17130d}
+section{padding:72px 0;border-color:var(--line)}
+h2{font-size:clamp(1.55rem,3vw,2rem);letter-spacing:-.025em}
+.card{background:linear-gradient(145deg,#1b1b1b,#141414);border-color:#34312d;border-radius:4px;transition:transform .22s ease,border-color .22s ease,background .22s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(198,164,106,.75)}
+.press-panel{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr);gap:26px;align-items:center;padding:30px;border:1px solid rgba(198,164,106,.28);background:linear-gradient(115deg,rgba(165,42,50,.10),rgba(23,23,23,.94) 58%);border-radius:4px}
+.press-kicker{display:block;color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.16em;margin-bottom:12px}
+.press-panel p{max-width:650px;color:var(--muted);margin:0}
+.press-action{display:flex;justify-content:flex-end}
+.press-action .btn{white-space:nowrap}
+.contact-card{border-radius:4px}
+footer{border-top:1px solid rgba(198,164,106,.15)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+[dir="rtl"] .hero:before{inset:5% auto auto -12%}
+[dir="rtl"] .hero:after{right:auto;left:4%}
+[dir="rtl"] h1{letter-spacing:0}
+[dir="rtl"] .press-action{justify-content:flex-start}
+@media(max-width:700px){.wrap{width:min(100% - 36px,1160px)}.hero{min-height:0;padding:76px 0 76px}.hero-mark{font-size:clamp(3.8rem,18vw,7rem);margin-bottom:28px}.hero:before{width:85vw;height:85vw;right:-30%}section{padding:52px 0}.press-panel{grid-template-columns:1fr;padding:23px}.press-action{justify-content:flex-start}}
+@media(max-width:520px){.cta{flex-direction:column;align-items:stretch}.cta .btn{text-align:center}.hero h1{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
 </style>
 
 <script type="application/ld+json">
@@ -161,14 +200,13 @@ footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-ite
 
 <main>
 <div class="hero">
-  <div class="eyebrow">Independent Artist · Ahwazi Arab</div>
+  <span class="hero-mark" aria-hidden="true">ESTEDAD</span>
+  <div class="eyebrow">Independent artist · Ahwazi Arab</div>
   <h1>Hussein Estedad</h1>
-  <p class="subtitle">
-    Hussein Estedad, known as Estedad, is an independent Ahwazi Arab rap and hip-hop artist creating music in Arabic.
-  </p>
+  <p class="subtitle">Independent Ahwazi Arab rap and hip-hop artist creating music in Arabic.</p>
   <div class="cta">
-    <a class="btn primary" href="https://youtube.com/@estedad" target="_blank" rel="noopener">Listen on YouTube</a>
-    <a class="btn" href="https://instagram.com/estedadofficial" target="_blank" rel="noopener">Instagram</a>
+    <a class="btn primary" href="https://youtube.com/@estedad" target="_blank" rel="noopener">Listen to the music</a>
+    <a class="btn" href="#music">Explore music</a>
   </div>
 </div>
 
@@ -177,6 +215,19 @@ footer{padding:30px 0 45px;color:#8f887e;font-size:.85rem;display:flex;align-ite
   <p class="bio">
     Hussein Estedad (Estedad) is an independent Ahwazi Arab rap and hip-hop artist who makes music in Arabic. His work explores identity, culture, social realities and freedom of expression through an authentic Ahwazi perspective.
   </p>
+</section>
+
+<section id="press">
+  <h2>Press & Media</h2>
+  <div class="press-panel">
+    <div>
+      <span class="press-kicker">OFFICIAL MEDIA CONTACT</span>
+      <p>For interviews, media features and professional collaborations, contact Estedad through the official email below.</p>
+    </div>
+    <div class="press-action">
+      <a class="btn" href="mailto:estedadofficial@gmail.com">Contact for media</a>
+    </div>
+  </div>
 </section>
 
 <section id="music">
