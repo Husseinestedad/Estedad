@@ -1,13 +1,13 @@
 :root {
   color-scheme: dark;
   --site-bg: #101010;
-  --site-surface: #191919;
-  --site-surface-soft: #151515;
-  --site-border: #343434;
+  --site-surface: #171717;
+  --site-surface-soft: #171717;
+  --site-border: #302d29;
   --site-text: #f2eee6;
-  --site-muted: #bdb8ae;
-  --site-gold: #d7b56d;
-  --site-gold-strong: #e4c47f;
+  --site-muted: #aaa39a;
+  --site-gold: #c6a46a;
+  --site-gold-strong: #c6a46a;
 }
 *,
 *::before,
